@@ -501,7 +501,7 @@ ninja.data = [{
         title: 'Google Scholar',
         section: 'Socials',
         handler: () => {
-          window.open("https://scholar.google.com/citations?user=fgss1nmaaaaj&hl=en", "_blank");
+          window.open("https://scholar.google.com/citations?user=fgsS1nMAAAAJ", "_blank");
         },
       },{
         id: 'social-github',
